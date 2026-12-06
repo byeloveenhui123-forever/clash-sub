@@ -1,444 +1,89 @@
-# auto-generated 2026-12-05 09:42:42 UTC
+# auto-generated 2026-12-06 09:24:50 UTC
 # nodes: 200 (non-vmess, mihomo latency-tested)
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: 001 | 70ms | n01349
-  persistent-keepalive: '5'
-  port: 2408
-  private-key: iP43+YO4O28eA8W6YRhSasNI0fggDS6efGoSL4AAIU4=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 213
-  - 69
-  - 137
-  server: 162.159.192.3
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: 002 | 71ms | n01347
-  persistent-keepalive: '5'
-  port: 2408
-  private-key: QA9tXp3mpp1GVAmE1wF/KAI4vT/pj6QaLaY4Lt1sXV0=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 149
-  - 115
-  - 173
-  server: 162.159.192.5
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8af2:447b:a9b9:b420:ebff/128
-  mtu: 1420
-  name: 003 | 81ms | n01345
-  port: 1014
-  private-key: eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  server: 8.6.112.30
-  type: wireguard
-  udp: true
-- cipher: aes-256-gcm
-  name: 004 | 83ms | n01305
-  password: pKEW8JPByTVTLtM
+- name: 001 | 74ms | n01542
   port: 443
-  server: 15.204.247.244
-  type: ss
-  udp: true
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: 005 | 83ms | n01344
-  persistent-keepalive: '5'
-  port: 4500
-  private-key: AF2nx4tmsO5yJFZHnTkUxGAcnWMhKUWrhfCgJJ79Ylg=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 4
-  - 150
-  - 196
-  server: 162.159.192.3
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8af2:447b:a9b9:b420:ebff/128
-  mtu: 1420
-  name: 006 | 91ms | n01346
-  port: 7559
-  private-key: eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  server: 8.6.112.51
-  type: wireguard
-  udp: true
-- name: 007 | 94ms | n01489
-  server: 38.121.43.225
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 008 | 94ms | n01563
-  server: 198.98.53.130
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
-  udp: true
-- name: 009 | 95ms | n01494
-  server: 38.121.43.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 010 | 96ms | n01304
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.32
-  type: ss
-  udp: true
-- name: 011 | 98ms | n01497
-  server: 216.106.178.169
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 012 | 99ms | n01532
-  server: 38.91.100.39
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 013 | 103ms | n01495
-  server: 167.88.63.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 014 | 104ms | n01528
-  server: 38.22.17.219
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 015 | 106ms | n01493
-  server: 172.111.36.123
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 016 | 111ms | n01548
-  server: 15.204.233.41
-  port: 8882
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 017 | 113ms | n01482
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  port: 28960
-  server: 138.197.89.234
-  type: ss
-  udp: true
-- name: 018 | 113ms | n01483
-  server: 185.230.230.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 019 | 114ms | n01506
-  server: 38.121.43.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 020 | 115ms | n01306
-  password: kDWvXYZoTBcGkC4
-  port: 8881
-  server: 15.204.246.108
-  type: ss
-  udp: true
-- name: 021 | 115ms | n01490
-  server: 38.22.17.129
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 022 | 121ms | n01484
-  server: 45.86.51.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 023 | 122ms | n01537
-  server: 137.184.174.93
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- cipher: aes-256-gcm
-  name: 024 | 125ms | n01307
-  password: FoOiGlkAA9yPEGP
-  port: 7307
-  server: 15.204.246.132
-  type: ss
-  udp: true
-- name: 025 | 125ms | n01534
-  server: 172.111.38.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 026 | 130ms | n01485
-  server: 193.151.163.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 027 | 135ms | n01510
-  server: 149.40.57.134
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 028 | 137ms | n01375
-  port: 9443
-  server: 198.44.137.27
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 029 | 140ms | n01538
-  server: 149.40.57.133
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 030 | 141ms | n01302
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
-  type: ss
-  udp: true
-- name: 031 | 143ms | n01313
+- name: 002 | 84ms | n01493
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 032 | 143ms | n01496
-  server: 173.244.56.9
+- name: 003 | 91ms | n01676
+  server: 43.110.53.59
   port: 443
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
+  cipher: aes-256-cfb
+  password: amazonskr05
   udp: true
-- name: 033 | 144ms | n01487
-  server: 193.151.160.9
+- name: 004 | 96ms | n01769
+  server: 23.150.152.38
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 034 | 144ms | n01488
-  server: 193.151.160.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 005 | 114ms | n01504
+  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
+  port: 35001
+  server: 104.223.109.230
+  skip-cert-verify: true
+  sni: bing.com
+  type: anytls
   udp: true
-- name: 035 | 145ms | n01492
-  server: 173.244.56.6
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 036 | 146ms | n01472
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-158.46.217.42
-  password: d0rfia3gczd6
-  tls: true
-  udp: true
-- name: 037 | 149ms | n01500
-  server: 149.40.57.138
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 038 | 151ms | n01531
-  server: 162.251.62.31
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 039 | 152ms | n00806
-  type: vless
-  network: ws
-  server: 104.20.0.89
-  port: 2053
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  servername: farsnewsir.pages.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: farsnewsir.pages.dev
-    path: /
-- name: 040 | 153ms | n01517
-  server: 38.91.107.188
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 041 | 154ms | n01251
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
-  type: ss
-  udp: true
-- name: 042 | 154ms | n01518
-  server: 95.215.201.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 043 | 157ms | n01248
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.141.125
-  type: ss
-  udp: true
-- name: 044 | 165ms | n01491
+- name: 006 | 121ms | n01759
   server: 169.197.142.68
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 045 | 186ms | n01486
-  server: 84.20.27.183
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 046 | 189ms | n01422
-  server: 172.96.192.167
-  port: 8443
-  type: vless
-  uuid: 8bb77b5e-1570-403f-b83c-829c4e455f77
-  tls: true
-  reality-opts:
-    public-key: c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU
-    short-id: c9de415d4fbfe49f
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 047 | 196ms | n01369
-  password: r8rv5cfp013l
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-178.171.61.26
-  udp: true
-- name: 048 | 199ms | n01465
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-176.100.138.42
-  password: d0rfia3gczd6
-  tls: true
-  udp: true
-- name: 049 | 221ms | n01353
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  skip-cert-verify: true
-  type: socks5
-  username: JzufiJ62
-  udp: true
 - ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:87d9:118e:a4cc:8d4d:f827/128
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
   mtu: 1280
-  name: 050 | 235ms | n01343
-  port: 1387
-  private-key: x54c2sqnoNG/zWZxtShcWQqc9qMbPrp0bZw1TehnbaY=
+  name: 007 | 130ms | n01518
+  port: 955
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   reserved:
   - 0
   - 0
   - 0
-  server: 8.6.112.251
+  server: 8.6.112.100
   type: wireguard
   udp: true
-- name: 051 | 236ms | n00044
-  type: vless
-  network: ws
-  server: 144.34.171.49
+- name: 008 | 132ms | n01761
+  server: 173.244.56.9
   port: 443
-  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
-  servername: vpn.pokertool.site
-  tls: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-  client-fingerprint: random
-  ws-opts:
-    headers:
-      Host: vpn.pokertool.site
-    path: /ws-70a22f9c78d4cfa9
-- name: 052 | 239ms | n01335
+- name: 009 | 133ms | n01770
+  server: 173.244.56.6
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 010 | 142ms | n01762
+  server: 95.215.201.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 011 | 143ms | n01510
   port: 9443
   server: 38.95.111.226
   skip-cert-verify: true
@@ -446,15 +91,7 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 053 | 269ms | n01354
-  password: lcFa8dTH
-  port: 62000
-  server: 94.194.165.32
-  skip-cert-verify: true
-  type: socks5
-  username: QyVdo5ks
-  udp: true
-- name: 054 | 275ms | n00403
+- name: 012 | 144ms | n00358
   type: vless
   network: ws
   server: 38.107.236.166
@@ -469,49 +106,28 @@ proxies:
     headers:
       Host: 3h-unitedstates3.09vpn.com
     path: /vless/
-- name: 055 | 302ms | n01341
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 056 | 309ms | n01332
-  password: self:x6uDCwbYrdqPUcmotDvuGXOi
-  port: 8444
-  server: vps.wannian.fun
-  servername: vps.wannian.fun
-  skip-cert-verify: false
-  sni: vps.wannian.fun
-  type: hysteria2
-  udp: true
-- name: 057 | 309ms | n01367
-  password: 'null'
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- cipher: aes-256-gcm
-  name: 058 | 310ms | n01275
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 013 | 151ms | n01744
+  server: 137.184.89.151
   port: 19999
-  server: 198.244.202.215
   type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 059 | 310ms | n01380
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
+- client-fingerprint: random
+  name: 014 | 154ms | n01409
+  network: ws
+  port: 443
+  server: 144.34.171.49
+  servername: vpn.pokertool.site
   tls: true
-  type: http
+  type: vless
+  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
+  ws-opts:
+    headers:
+      Host: vpn.pokertool.site
+    path: /ws-70a22f9c78d4cfa9
   udp: true
-- name: 060 | 311ms | n01339
+- name: 015 | 156ms | n01509
   port: 9002
   server: 138.199.35.212
   skip-cert-verify: true
@@ -519,360 +135,689 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 061 | 311ms | n01366
+- name: 016 | 156ms | n01699
+  type: http
+  server: 138.199.35.195
   port: 9002
-  server: 138.199.35.198
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 017 | 178ms | n01758
+  server: 38.128.66.32
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 018 | 184ms | n01750
+  server: 38.121.43.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 019 | 184ms | n01764
+  server: 172.111.36.123
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 020 | 184ms | n01766
+  server: 38.121.43.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 021 | 185ms | n01748
+  server: 38.121.43.225
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 022 | 190ms | n01752
+  server: 216.106.178.169
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: 023 | 196ms | n01517
+  port: 928
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.23
+  type: wireguard
+  udp: true
+- name: 024 | 206ms | n01767
+  server: 38.91.100.39
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 025 | 208ms | n01757
+  server: 149.40.57.134
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- ip: 172.16.0.2/32
+  keepalive: '5'
+  mtu: 1280
+  name: 026 | 209ms | n01521
+  persistent-keepalive: '5'
+  port: 4500
+  private-key: QN9e//MZcXBdaz7vDo7hX6tY5xh2yFzlActftLGlA10=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 255
+  - 89
+  - 117
+  server: 162.159.192.1
+  type: wireguard
+  udp: true
+  wnoise: quic
+  wnoisecount: '5'
+  wnoisedelay: '5'
+  wpayloadsize: 40-90
+- name: 027 | 210ms | n01760
+  server: 38.22.17.219
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 028 | 210ms | n01772
+  server: 172.111.38.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 029 | 211ms | n01755
+  server: 149.40.57.138
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 030 | 212ms | n01746
+  server: 38.22.17.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 031 | 213ms | n01779
+  server: 149.40.57.133
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 032 | 214ms | n01765
+  server: 167.88.63.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: 033 | 224ms | n01516
+  password: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  port: 8742
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.207
+  skip-cert-verify: false
+  tls: false
+  type: wireguard
+  udp: true
+- name: 034 | 228ms | n01723
+  server: 193.151.163.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 035 | 231ms | n01724
+  server: 185.230.230.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 036 | 233ms | n01756
+  server: 45.86.51.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 037 | 236ms | n01801
+  server: 198.98.53.130
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+  udp: true
+- ip: 172.16.0.2/32
+  mtu: 1380
+  name: 038 | 237ms | n01520
+  port: 2371
+  presharedkey: ''
+  private-key: CBMxaub4dG7Q9W91x4+lUCqtF9eV1BN+4osBfWZNXHs=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 225
+  - 17
+  - 205
+  server: 162.159.195.4
+  type: wireguard
+  udp: true
+- cipher: aes-256-gcm
+  name: 039 | 244ms | n01419
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  type: ss
+  udp: true
+- name: 040 | 246ms | n01783
+  server: 15.204.247.244
+  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: 041 | 246ms | n01795
+  server: 138.197.89.234
+  port: 28960
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  udp: true
+- name: 042 | 253ms | n01794
+  server: 15.204.246.108
+  port: 8881
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: 043 | 257ms | n01725
+  server: 193.151.160.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 044 | 258ms | n01763
+  server: 38.91.107.188
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 045 | 260ms | n01726
+  server: 193.151.160.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 046 | 260ms | n01768
+  server: 162.251.62.31
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- ip: 172.16.0.2/32
+  keepalive: '5'
+  mtu: 1280
+  name: 047 | 261ms | n01519
+  persistent-keepalive: '5'
+  port: 500
+  private-key: SLQM1iGPVovYSVkSPiyHJo7for5BfVoXBdhB+mPFxUE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 220
+  - 50
+  - 126
+  server: 162.159.192.5
+  type: wireguard
+  udp: true
+  wnoise: quic
+  wnoisecount: '5'
+  wnoisedelay: '5'
+  wpayloadsize: 40-90
+- name: 048 | 261ms | n01644
+  server: 104.21.87.20
+  port: 2083
+  type: vless
+  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
+  tls: true
+  alpn:
+  - http/1.1
+  servername: cdn.crackerbinam.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /connect-a7b2
+    headers:
+      Host: cdn.crackerbinam.org
+  udp: true
+- name: 049 | 271ms | n01727
+  server: 84.20.27.183
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 050 | 292ms | n01704
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2001fd84-zone-isp_proxy1-ip-158.46.196.41
+  password: zy2hmqcbqn3e
+  tls: true
+  sni: brd.superproxy.io
+  udp: true
+- name: 051 | 312ms | n01647
+  server: 66.154.102.29
+  port: 8444
+  type: hysteria2
+  password: Hy2@66.154.102.29#Secure
+  auth: Hy2@66.154.102.29#Secure
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  udp: true
+- name: 052 | 318ms | n01771
+  server: 137.184.174.93
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 053 | 321ms | n01551
+  port: 9443
+  server: 198.44.157.19
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 062 | 314ms | n01355
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.87
-  skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
-  udp: true
-- name: 063 | 314ms | n01356
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  skip-cert-verify: true
-  type: socks5
-  username: u_rb1dba2
-  udp: true
-- name: 064 | 317ms | n01359
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.30
-  skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
-  udp: true
 - cipher: aes-256-gcm
-  name: 065 | 326ms | n01270
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.27
+  name: 054 | 350ms | n01453
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 066 | 332ms | n01274
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 067 | 332ms | n01277
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
-  udp: true
-- name: 068 | 333ms | n01377
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
+- name: 055 | 354ms | n01552
+  password: 9p27ahf20ga4
+  port: 44445
+  server: brd.superproxy.io
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-31.204.24.222
   udp: true
-- name: 069 | 335ms | n01336
-  password: 'null'
-  port: 9002
-  server: 138.199.35.198
+- name: 056 | 363ms | n01548
+  password: 8ajed28p064z
+  port: 44445
+  server: brd.superproxy.io
   skip-cert-verify: true
-  sni: 138.199.35.198
   tls: true
   type: http
-  username: 'null'
+  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-178.171.23.238
   udp: true
-- cipher: aes-256-gcm
-  name: 070 | 340ms | n01293
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.19.29
+- name: 057 | 365ms | n01543
+  password: 8ad5eunh3y35
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-31.204.22.93
+  udp: true
+- name: 058 | 365ms | n01544
+  password: zy2hmqcbqn3e
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_2001fd84-zone-isp_proxy1-ip-158.46.197.241
+  udp: true
+- name: 059 | 377ms | n01541
+  password: d0rfia3gczd6
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-31.204.22.113
+  udp: true
+- name: 060 | 379ms | n01698
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-91.108.205.148
+  password: 17rv2wmf17q7
+  tls: true
+  udp: true
+- name: 061 | 387ms | n01545
+  password: wxm83mqupmpl
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-72.56.164.160
+  udp: true
+- name: 062 | 398ms | n01546
+  password: 8h8yiwjh7k1k
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-176.100.139.152
+  udp: true
+- name: 063 | 403ms | n01697
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-91.108.223.139
+  password: mrlo2mp61vrn
+  tls: true
+  udp: true
+- name: 064 | 408ms | n01791
+  server: 15.204.233.41
+  port: 8882
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: 065 | 415ms | n01707
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_d567d4d0-zone-isp_proxy1-ip-31.204.13.224
+  password: e1dlf4jjg6uv
+  tls: true
+  udp: true
+- name: 066 | 418ms | n01556
+  password: vao32zc16ysw
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_151cd310-zone-isp_proxy1-ip-31.105.180.68
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 067 | 435ms | n01427
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.149.216
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 071 | 341ms | n01292
+  name: 068 | 443ms | n01444
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.241.19.36
+  server: 142.202.51.22
   type: ss
   udp: true
-- name: 072 | 343ms | n01576
-  server: 5.188.181.201
-  port: 9025
-  type: ss
-  cipher: aes-256-cfb
-  password: XPtzA9sCug3SPR4c
+- name: 069 | 443ms | n01702
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_67fe4161-zone-isp_proxy2-ip-178.171.55.82
+  password: 1h3l5tcvsmoz
+  tls: true
   udp: true
-- name: 073 | 346ms | n01511
+- name: 070 | 457ms | n01547
+  password: lloe5qsu194c
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-92.112.88.166
+  udp: true
+- cipher: aes-256-gcm
+  name: 071 | 458ms | n01443
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.202.215
+  type: ss
+  udp: true
+- name: 072 | 458ms | n01700
+  type: ss
+  server: 89.125.151.127
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+  udp: true
+- name: 073 | 459ms | n01754
   server: 109.201.152.181
   port: 443
   type: ss
   cipher: aes-128-cfb
   password: shadowsocks
   udp: true
-- name: 074 | 351ms | n01566
-  server: 141.98.101.179
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
 - cipher: aes-256-gcm
-  name: 075 | 352ms | n01272
+  name: 074 | 461ms | n01445
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 38.114.120.221
   type: ss
   udp: true
-- name: 076 | 355ms | n01547
-  server: 82.38.31.47
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 077 | 355ms | n01560
-  server: 5.188.181.201
-  port: 9030
-  type: ss
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-  udp: true
-- name: 078 | 358ms | n01591
-  server: 5.188.181.201
-  port: 9011
-  type: ss
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 079 | 360ms | n01294
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.46
-  type: ss
-  udp: true
-- name: 080 | 361ms | n01540
-  server: 82.38.31.49
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- cipher: aes-256-gcm
-  name: 081 | 362ms | n01278
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.206.9
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 082 | 363ms | n01281
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.178
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 083 | 363ms | n01295
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
-  type: ss
-  udp: true
-- name: 084 | 367ms | n01521
-  server: 82.38.31.179
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 085 | 368ms | n01505
-  server: 82.38.31.186
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 086 | 369ms | n01545
-  server: 82.38.31.35
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 087 | 369ms | n01546
-  server: 82.38.31.62
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 088 | 369ms | n01554
-  server: 82.38.31.176
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 089 | 371ms | n01364
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 090 | 371ms | n01558
-  server: 5.188.181.201
-  port: 9014
-  type: ss
-  cipher: aes-256-cfb
-  password: KnJGad3FqTvjqbaX
-  udp: true
-- name: 091 | 371ms | n01559
-  server: 82.38.31.219
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 092 | 372ms | n01498
-  server: 82.38.31.212
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 093 | 373ms | n01501
-  server: 82.38.31.205
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 094 | 373ms | n01535
-  server: 82.38.31.191
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 095 | 375ms | n01502
-  server: 193.29.139.168
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  udp: true
-- name: 096 | 375ms | n01567
-  server: 141.98.101.182
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- type: ss
-  name: 097 | 376ms | n01184
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  tls: false
-  skip-cert-verify: false
-  udp: true
-- name: 098 | 376ms | n01509
-  server: 193.29.139.198
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 099 | 376ms | n01543
-  server: 82.38.31.61
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 100 | 377ms | n01564
-  server: 82.38.31.199
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 101 | 378ms | n01522
-  server: 193.29.139.223
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 102 | 378ms | n01541
-  server: 82.38.31.66
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 103 | 378ms | n01579
-  server: 5.188.181.201
-  port: 9027
-  type: ss
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
-  udp: true
-- cipher: aes-128-gcm
-  name: 104 | 379ms | n01280
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.181
-  type: ss
-  udp: true
-- name: 105 | 379ms | n01530
+- name: 075 | 467ms | n01730
   server: 193.29.139.147
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 106 | 379ms | n01551
+- name: 076 | 473ms | n01679
+  server: cdn.crackerbinam.org
+  port: 2083
+  type: vless
+  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
+  tls: true
+  alpn:
+  - http/1.1
+  servername: cdn.crackerbinam.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /connect-a7b2
+    headers:
+      Host: cdn.crackerbinam.org
+  udp: true
+- name: 077 | 473ms | n01781
+  server: 82.38.31.47
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 078 | 474ms | n01728
+  server: 193.29.139.168
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  udp: true
+- name: 079 | 474ms | n01775
+  server: 82.38.31.61
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 080 | 477ms | n01461
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.216
+  type: ss
+  udp: true
+- name: 081 | 481ms | n01740
+  server: 82.38.31.206
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 082 | 485ms | n00412
+  type: ss
+  network: tcp
+  server: 82.38.31.212
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  skip-cert-verify: false
+  udp: true
+  cipher: chacha20-ietf-poly1305
+- cipher: aes-256-gcm
+  name: 083 | 485ms | n01446
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.206.9
+  type: ss
+  udp: true
+- name: 084 | 485ms | n01797
+  server: 84.247.155.196
+  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: 085 | 488ms | n01751
+  server: 82.38.31.214
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 086 | 488ms | n01778
+  server: 82.38.31.62
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 087 | 492ms | n01736
+  server: 82.38.31.194
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- cipher: aes-256-gcm
+  name: 088 | 493ms | n01439
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
+  udp: true
+- name: 089 | 493ms | n01732
+  server: 82.38.31.186
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- cipher: aes-256-gcm
+  name: 090 | 496ms | n01457
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.29
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 091 | 496ms | n01722
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 193.29.139.198
+  type: ss
+  udp: true
+- name: 092 | 497ms | n01733
+  server: 82.38.31.187
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 093 | 498ms | n01742
+  server: 82.38.31.217
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 094 | 498ms | n01780
+  server: 82.38.31.49
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 095 | 499ms | n01735
+  server: 82.38.31.179
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 096 | 500ms | n01782
+  server: 82.38.31.48
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- cipher: aes-256-gcm
+  name: 097 | 501ms | n01437
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.110
+  type: ss
+  udp: true
+- name: 098 | 501ms | n01774
+  server: 178.83.185.156
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 099 | 502ms | n01743
   server: 82.38.31.218
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 107 | 380ms | n01504
-  server: 82.38.31.203
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 108 | 380ms | n01520
-  server: 82.38.31.202
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 109 | 380ms | n01526
-  server: 82.38.31.181
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 110 | 380ms | n01529
+- name: 100 | 503ms | n01739
   server: 82.38.31.192
   port: 8080
   type: ss
@@ -880,244 +825,189 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - cipher: aes-256-gcm
-  name: 111 | 381ms | n01271
+  name: 101 | 505ms | n01456
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.142
+  server: 151.241.19.36
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 112 | 381ms | n01273
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  type: ss
-  udp: true
-- name: 113 | 381ms | n01503
-  server: 82.38.31.213
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 114 | 382ms | n01261
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.170.95
-  type: ss
-  udp: true
-- name: 115 | 382ms | n01508
-  server: 82.38.31.194
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 116 | 382ms | n01514
-  server: 82.38.31.187
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 117 | 384ms | n01507
-  server: 82.38.31.217
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 118 | 384ms | n01524
-  server: 82.38.31.214
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 119 | 384ms | n01533
+- name: 102 | 506ms | n01737
   server: 82.38.31.193
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 120 | 384ms | n01586
-  server: 82.38.31.178
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 121 | 385ms | n01523
-  server: 82.38.31.190
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 122 | 386ms | n01525
-  server: 82.38.31.189
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
 - cipher: aes-256-gcm
-  name: 123 | 387ms | n01268
+  name: 103 | 509ms | n01438
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.162.152.22
+  server: 167.17.64.27
   type: ss
   udp: true
-- name: 124 | 387ms | n01516
-  server: 82.38.31.210
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 125 | 388ms | n01562
-  server: 5.188.181.201
-  port: 9029
-  type: ss
-  cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
-  udp: true
-- name: 126 | 389ms | n01499
-  server: 82.38.31.180
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 127 | 390ms | n01378
-  password: None
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 128 | 390ms | n01544
-  server: 82.38.31.48
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 129 | 391ms | n01577
-  server: 5.188.181.201
-  port: 9005
-  type: ss
-  cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
-  udp: true
-- cipher: aes-256-gcm
-  name: 130 | 392ms | n01282
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  type: ss
-  udp: true
-- name: 131 | 392ms | n01542
-  server: 178.83.185.156
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 132 | 399ms | n01262
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.143.169
-  type: ss
-  udp: true
-- name: 133 | 399ms | n01513
-  server: 82.38.31.216
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 134 | 403ms | n00016
-  type: vless
-  network: tcp
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  tls: false
-  ws-opts:
-    path: /
-  udp: true
-- cipher: aes-256-gcm
-  name: 135 | 413ms | n01258
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.104
-  type: ss
-  udp: true
-- name: 136 | 418ms | n01550
-  server: 168.138.205.100
-  port: 53758
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- cipher: aes-256-gcm
-  name: 137 | 419ms | n01283
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 138 | 419ms | n01285
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.90
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 139 | 420ms | n01284
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  type: ss
-  udp: true
-- name: 140 | 421ms | n01515
-  server: 82.38.31.184
+- name: 104 | 509ms | n01738
+  server: 82.38.31.191
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 141 | 422ms | n01246
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: 152.53.1.57
+  name: 105 | 510ms | n01459
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.162
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 106 | 510ms | n01460
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.181
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 142 | 423ms | n01257
+  name: 107 | 512ms | n01425
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 186.190.215.251
   type: ss
   udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 108 | 512ms | n01434
+  password: qItG8SueYQcP
+  port: 443
+  server: 108.181.121.170
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 109 | 512ms | n01458
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.46
+  type: ss
+  udp: true
+- name: 110 | 515ms | n01753
+  server: 82.38.31.184
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 111 | 515ms | n01776
+  server: 82.38.31.66
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
 - cipher: aes-256-gcm
-  name: 143 | 430ms | n01247
+  name: 112 | 517ms | n01436
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.110.60.9
+  server: 23.162.152.22
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 113 | 518ms | n01441
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.22
+  type: ss
+  udp: true
+- name: 114 | 518ms | n01773
+  server: 82.38.31.35
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 115 | 520ms | n01741
+  server: 82.38.31.213
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- cipher: aes-128-gcm
+  name: 116 | 523ms | n01449
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.178
+  type: ss
+  udp: true
+- name: 117 | 525ms | n01731
+  server: 82.38.31.202
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- cipher: aes-256-gcm
+  name: 118 | 526ms | n01424
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.127
+  type: ss
+  udp: true
+- name: 119 | 526ms | n01803
+  server: 141.98.101.182
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 120 | 529ms | n00439
+  type: ss
+  network: tcp
+  server: 82.38.31.180
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  skip-cert-verify: false
+  udp: true
+  cipher: chacha20-ietf-poly1305
+- cipher: aes-256-gcm
+  name: 121 | 529ms | n01464
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.243
   type: ss
   udp: true
 - type: ss
-  name: 144 | 434ms | n01183
-  server: 202.50.253.45
+  name: 122 | 532ms | n01294
+  server: 202.50.253.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+  udp: true
+- type: ss
+  name: 123 | 534ms | n01298
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+  udp: true
+- cipher: aes-128-gcm
+  name: 124 | 537ms | n01448
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.181
+  type: ss
+  udp: true
+- name: 125 | 537ms | n01802
+  server: 141.98.101.179
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- type: ss
+  name: 126 | 539ms | n01299
+  server: 202.50.253.81
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -1125,14 +1015,30 @@ proxies:
   skip-cert-verify: false
   udp: true
 - cipher: aes-256-gcm
-  name: 145 | 435ms | n01297
+  name: 127 | 540ms | n01450
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 138.199.55.243
+  server: 202.50.253.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 128 | 542ms | n01426
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.104
   type: ss
   udp: true
 - type: ss
-  name: 146 | 436ms | n01185
+  name: 129 | 543ms | n01292
+  server: 202.50.253.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+  udp: true
+- type: ss
+  name: 130 | 543ms | n01300
   server: 202.50.253.72
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1141,23 +1047,25 @@ proxies:
   skip-cert-verify: false
   udp: true
 - type: ss
-  name: 147 | 443ms | n01180
-  server: 202.50.253.27
+  name: 131 | 545ms | n01297
+  server: 202.50.253.45
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   tls: false
   skip-cert-verify: false
   udp: true
-- cipher: aes-256-gcm
-  name: 148 | 446ms | n01286
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 132 | 546ms | n01293
+  server: 202.50.253.36
   port: 19999
-  server: 185.164.175.81
-  type: ss
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
   udp: true
 - type: ss
-  name: 149 | 448ms | n01182
+  name: 133 | 548ms | n01296
   server: 202.50.253.54
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1165,8 +1073,16 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
+- name: 134 | 548ms | n01528
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  skip-cert-verify: true
+  type: socks5
+  username: UBXich0K
+  udp: true
 - type: ss
-  name: 150 | 456ms | n01181
+  name: 135 | 550ms | n01295
   server: 202.50.253.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1174,68 +1090,59 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 151 | 461ms | n01266
-  password: qItG8SueYQcP
-  port: 443
-  server: 108.181.121.170
-  type: ss
+- name: 136 | 556ms | n01527
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
+  skip-cert-verify: true
+  type: socks5
+  username: UBXich0K
   udp: true
-- name: 152 | 462ms | n01549
-  server: jpa.123069.xyz
-  port: 53758
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- cipher: chacha20-ietf
-  name: 153 | 467ms | n01452
-  obfs: tls1.2_ticket_auth
-  obfsparam: ''
-  password: dongtaiwang.com
-  port: 33336
-  protocol: auth_chain_a
-  protocolparam: ''
-  server: ssr2.762988.xyz
-  type: ssr
-  udp: true
-- name: 154 | 469ms | n01441
-  server: 94.228.222.89
-  port: 443
-  type: vless
-  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: key-master-saver.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 155 | 474ms | n00535
-  type: vless
-  network: ws
-  server: sc-thenetherlands1.09vpn.com
-  port: 80
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-  skip-cert-verify: false
-  tls: false
-  udp: true
-  encryption: none
-  packet-encoding: xudp
-  ws-opts:
-    headers:
-      Host: sc-thenetherlands1.09vpn.com
-    path: /vless/
 - cipher: aes-256-gcm
-  name: 156 | 486ms | n01253
-  password: g5MeD6Ft3CWlJId
-  port: 5003
-  server: 51.222.155.32
+  name: 137 | 560ms | n01415
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.110.60.9
   type: ss
   udp: true
-- name: 157 | 489ms | n01192
+- cipher: aes-256-gcm
+  name: 138 | 569ms | n01451
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.164.175.81
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 139 | 572ms | n01414
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  port: 8388
+  server: 152.53.1.57
+  type: ss
+  udp: true
+- name: 140 | 584ms | n01657
+  server: 38.47.105.5
+  port: 8443
+  type: hysteria2
+  password: vps_hy2_password_2026
+  auth: vps_hy2_password_2026
+  sni: bing.com
+  skip-cert-verify: true
+  udp: true
+- name: 141 | 586ms | n01777
+  server: 149.88.106.73
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 142 | 586ms | n01809
+  server: 15.204.247.206
+  port: 4444
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: 143 | 589ms | n01308
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 171.22.183.158
@@ -1244,42 +1151,402 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
+- name: 144 | 589ms | n01786
+  server: 5.188.181.201
+  port: 9030
+  type: ss
+  cipher: aes-256-cfb
+  password: GeregetR8cvQHzYr
+  udp: true
+- cipher: aes-256-gcm
+  name: 145 | 593ms | n01465
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 146 | 599ms | n01467
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 158 | 526ms | n01263
+  name: 147 | 600ms | n01428
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 47.254.171.1
+  server: 47.254.128.109
   type: ss
   udp: true
-- name: 159 | 527ms | n01572
-  server: 146.70.61.37
-  port: 8080
+- cipher: aes-256-gcm
+  name: 148 | 600ms | n01466
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
   udp: true
-- name: 160 | 531ms | n01553
+- name: 149 | 602ms | n01785
+  server: jpa.123069.xyz
+  port: 53758
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: 150 | 604ms | n01388
+  network: ws
+  port: 14430
+  server: 138.124.70.41
+  servername: 138.124.70.41
+  tls: false
+  type: vless
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  ws-opts:
+    headers:
+      Host: 138.124.70.41
+    path: /vless
+  udp: true
+- name: 151 | 606ms | n01395
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
+  udp: true
+- name: 152 | 608ms | n01833
+  server: 5.188.181.201
+  port: 9031
+  type: ss
+  cipher: aes-256-cfb
+  password: BwcAUZk8hUFAkDGN
+  udp: true
+- name: 153 | 616ms | n01822
+  server: 5.188.181.201
+  port: 9025
+  type: ss
+  cipher: aes-256-cfb
+  password: XPtzA9sCug3SPR4c
+  udp: true
+- name: 154 | 633ms | n01836
+  server: 5.188.181.201
+  port: 9040
+  type: ss
+  cipher: aes-256-cfb
+  password: p9z5BVADH2YFs3MN
+  udp: true
+- name: 155 | 634ms | n01663
+  server: 185.134.203.106
+  port: 443
+  type: vless
+  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.3.3.7
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 156 | 634ms | n01796
+  server: 5.188.181.201
+  port: 9003
+  type: ss
+  cipher: aes-256-cfb
+  password: JdmRK9gMEqFgs8nP
+  udp: true
+- name: 157 | 636ms | n01787
   server: 5.188.181.201
   port: 9054
   type: ss
   cipher: aes-256-cfb
   password: VcFuyXvND2yQWSFY
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 161 | 538ms | n01260
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.128.109
+- cipher: aes-256-gcm
+  name: 158 | 648ms | n01435
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  port: 40647
+  server: 213.176.92.148
   type: ss
   udp: true
-- name: 162 | 545ms | n01321
+- name: 159 | 650ms | n01655
+  server: 9.247.23.153
   port: 443
-  server: 212.102.63.31
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- cipher: aes-256-gcm
+  name: 160 | 664ms | n01442
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.201.129
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 161 | 666ms | n01430
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  port: 443
+  server: 89.127.4.161
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 162 | 675ms | n01447
+  password: RexnBgU7EV5ADxG
+  port: 7001
+  server: 94.156.250.148
+  type: ss
+  udp: true
+- name: 163 | 676ms | n01619
+  server: 8.210.92.38
+  port: 443
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 164 | 679ms | n01818
+  server: 146.70.61.37
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 165 | 680ms | n01784
+  server: 82.38.31.199
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- fingerprint: ''
+  name: 166 | 700ms | n01550
+  password: dongtaiwang.com
+  port: 23550
+  server: ip5.934618.xyz
+  skip-cert-verify: false
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
+  username: dongtaiwang.com
+- name: 167 | 706ms | n01832
+  server: 5.188.181.201
+  port: 9041
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+  udp: true
+- name: 168 | 712ms | n01318
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.146
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
+  udp: true
+- name: 169 | 714ms | n01708
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2bd1cb46-zone-isp_proxy1-ip-31.204.5.99
+  password: ovqy6ox2155r
+  tls: true
+  udp: true
+- name: 170 | 717ms | n01317
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.113
+  skip-cert-verify: false
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+  udp: true
+- name: 171 | 719ms | n01654
+  server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 172 | 722ms | n01714
+  type: http
+  server: 152.69.230.221
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 173 | 723ms | n01622
+  server: 104.16.148.244
+  port: 8080
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 174 | 726ms | n01462
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.207
+  type: ss
+  udp: true
+- name: 175 | 729ms | n01680
+  server: 104.224.47.81
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 176 | 731ms | n01808
+  server: 68.183.227.4
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 177 | 732ms | n01320
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.38
+  skip-cert-verify: false
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+  udp: true
+- alpn:
+  - h3
+  name: 178 | 734ms | n01319
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.190
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+  udp: true
+- name: 179 | 744ms | n01412
+  port: 2086
+  server: 150.95.109.109
+  tls: false
+  type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+  udp: true
+- name: 180 | 747ms | n01600
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 163 | 565ms | n01327
+  username: 'null'
+- name: 181 | 748ms | n01499
+  password: 'null'
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 182 | 748ms | n01601
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 183 | 749ms | n01500
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 184 | 749ms | n01501
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: 185 | 752ms | n01403
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  udp: true
+- name: 186 | 752ms | n01701
+  type: http
+  server: 84.17.47.148
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 187 | 754ms | n01603
+  password: None
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 188 | 758ms | n01506
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  sni: 84.17.47.147
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 189 | 758ms | n01709
+  type: http
+  server: 84.17.47.123
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 190 | 770ms | n01602
   password: None
   port: 9002
   server: 84.17.47.149
@@ -1287,53 +1554,27 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 164 | 569ms | n00017
+- name: 191 | 770ms | n01668
+  server: 196.240.125.230
+  port: 8443
   type: vless
-  network: ws
-  server: 45.144.234.157
-  port: 14430
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  tls: false
-  ws-opts:
-    headers:
-      Host: 45.144.234.157
-    path: /vless
-  udp: true
-- name: 165 | 570ms | n01442
-  server: 153.56.231.249
-  port: 443
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
   tls: true
-  reality-opts:
-    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-    short-id: 761e084bfa7e0c78
-  servername: b1fca7g.pl11.hopnode.icu
+  alpn:
+  - h2
+  flow: xtls-rprx-vision
+  servername: api-v1-6b10251e.vmagnum.win
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 9de69a52a650
+  network: tcp
   udp: true
-- alpn:
-  - h3
-  name: 166 | 572ms | n01205
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 167 | 573ms | n01312
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 192 | 777ms | n01599
   port: 443
-  server: 47.254.183.65
-  type: ss
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-- name: 168 | 574ms | n01417
+- name: 193 | 782ms | n01631
   server: 94.185.83.38
   port: 443
   type: vless
@@ -1347,497 +1588,284 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 169 | 576ms | n01326
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 170 | 577ms | n01151
-  type: vless
-  network: tcp
-  server: 196.240.125.18
-  port: 8443
-  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
-  servername: api-v1-6b0eb825.vmagnum.win
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- cipher: aes-256-gcm
-  name: 171 | 578ms | n01256
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.127
-  type: ss
-  udp: true
-- name: 172 | 580ms | n01316
+- name: 194 | 783ms | n01496
   port: 443
   server: 146.70.123.98
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 173 | 580ms | n01323
-  password: 'null'
-  port: 9002
-  server: 84.17.47.148
+- name: 195 | 785ms | n01348
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: promo.betust.net
   skip-cert-verify: true
-  tls: true
-  type: http
+  tls: false
+  type: hysteria2
   udp: true
-  username: 'null'
-- name: 174 | 584ms | n01320
+- name: 196 | 789ms | n01396
+  network: ws
+  port: 8080
+  server: 8.6.112.86
+  tls: false
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
+  udp: true
+- alpn:
+  - h3
+  name: 197 | 790ms | n01321
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  http-opts:
+    headers:
+      Host:
+      - amp-api.games.apple.com
+    path:
+    - /
+  name: 198 | 799ms | n01489
+  network: http
+  port: 39011
+  server: 63.189.233.45
+  servername: 63.189.233.45
+  tls: true
+  type: vless
+  udp: true
+  uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
+  xudp: true
+- name: 199 | 801ms | n01497
   port: 6103
   server: 87.98.174.157
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 175 | 585ms | n01324
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
+- name: 200 | 823ms | n01532
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
   skip-cert-verify: true
-  tls: true
-  type: http
+  type: socks5
+  username: tB4vN7qP
   udp: true
-  username: 'null'
-- name: 176 | 589ms | n01325
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 177 | 590ms | n01329
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 178 | 596ms | n01328
-  password: None
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: 179 | 597ms | n01300
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 180 | 598ms | n01298
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 181 | 599ms | n01299
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-  udp: true
-- name: 182 | 600ms | n01536
-  server: 149.88.106.73
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 183 | 601ms | n01330
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 184 | 620ms | n01152
-  type: vless
-  network: tcp
-  server: 196.240.125.226
-  port: 8443
-  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
-  servername: api-v1-6b0f0c5e.vmagnum.win
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 185 | 627ms | n01160
-  type: vless
-  network: tcp
-  server: 196.240.125.227
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  servername: api-v1-6b10251e.vmagnum.win
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 186 | 631ms | n00567
-  type: vless
-  network: tcp
-  server: 212.41.28.104
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  servername: akzvjfpucditncujua.fcloudservices.site
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  flow: ''
-- name: 187 | 632ms | n01318
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 188 | 640ms | n01319
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 189 | 640ms | n01322
-  port: 443
-  server: 149.36.51.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 190 | 647ms | n01317
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 191 | 647ms | n01406
-  server: nl.alpheratzz.org
-  port: 8443
-  type: vless
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  tls: true
-  alpn:
-  - h2
-  flow: xtls-rprx-vision
-  servername: api-v1-6b10251e.vmagnum.win
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 192 | 656ms | n01370
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 193 | 658ms | n01376
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 82.196.9.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: testuser1
-  udp: true
-- name: 194 | 666ms | n00926
-  type: vless
-  network: ws
-  server: 91.107.182.189
-  port: 993
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-  servername: hw8.iranichergh.com.
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  flow: ''
-  ws-opts:
-    headers:
-      Host: hw8.iranichergh.com.
-- name: 195 | 668ms | n01459
-  type: http
-  server: 158.173.154.4
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 196 | 676ms | n01315
-  password: None
-  port: 9443
-  server: 152.233.16.174
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 197 | 676ms | n01602
-  server: sky1.tw.fastline0927.com
-  port: 443
-  type: hysteria2
-  password: YlijfGmWucFyK7CWFSvhzNw9
-  auth: YlijfGmWucFyK7CWFSvhzNw9
-  sni: sky1.tw.fastline0927.com
-  skip-cert-verify: true
-  udp: true
-- name: 198 | 679ms | n01314
-  port: 443
-  server: 185.216.35.66
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 199 | 686ms | n01385
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 200 | 692ms | n01052
-  type: vless
-  network: tcp
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  servername: hy.cksurge.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  flow: ''
 proxy-groups:
 - name: AUTO-FASTEST
   type: url-test
   proxies:
-  - 001 | 70ms | n01349
-  - 002 | 71ms | n01347
-  - 003 | 81ms | n01345
-  - 004 | 83ms | n01305
-  - 005 | 83ms | n01344
-  - 006 | 91ms | n01346
-  - 007 | 94ms | n01489
-  - 008 | 94ms | n01563
-  - 009 | 95ms | n01494
-  - 010 | 96ms | n01304
-  - 011 | 98ms | n01497
-  - 012 | 99ms | n01532
-  - 013 | 103ms | n01495
-  - 014 | 104ms | n01528
-  - 015 | 106ms | n01493
-  - 016 | 111ms | n01548
-  - 017 | 113ms | n01482
-  - 018 | 113ms | n01483
-  - 019 | 114ms | n01506
-  - 020 | 115ms | n01306
-  - 021 | 115ms | n01490
-  - 022 | 121ms | n01484
-  - 023 | 122ms | n01537
-  - 024 | 125ms | n01307
-  - 025 | 125ms | n01534
-  - 026 | 130ms | n01485
-  - 027 | 135ms | n01510
-  - 028 | 137ms | n01375
-  - 029 | 140ms | n01538
-  - 030 | 141ms | n01302
-  - 031 | 143ms | n01313
-  - 032 | 143ms | n01496
-  - 033 | 144ms | n01487
-  - 034 | 144ms | n01488
-  - 035 | 145ms | n01492
-  - 036 | 146ms | n01472
-  - 037 | 149ms | n01500
-  - 038 | 151ms | n01531
-  - 039 | 152ms | n00806
-  - 040 | 153ms | n01517
-  - 041 | 154ms | n01251
-  - 042 | 154ms | n01518
-  - 043 | 157ms | n01248
-  - 044 | 165ms | n01491
-  - 045 | 186ms | n01486
-  - 046 | 189ms | n01422
-  - 047 | 196ms | n01369
-  - 048 | 199ms | n01465
-  - 049 | 221ms | n01353
-  - 050 | 235ms | n01343
-  - 051 | 236ms | n00044
-  - 052 | 239ms | n01335
-  - 053 | 269ms | n01354
-  - 054 | 275ms | n00403
-  - 055 | 302ms | n01341
-  - 056 | 309ms | n01332
-  - 057 | 309ms | n01367
-  - 058 | 310ms | n01275
-  - 059 | 310ms | n01380
-  - 060 | 311ms | n01339
-  - 061 | 311ms | n01366
-  - 062 | 314ms | n01355
-  - 063 | 314ms | n01356
-  - 064 | 317ms | n01359
-  - 065 | 326ms | n01270
-  - 066 | 332ms | n01274
-  - 067 | 332ms | n01277
-  - 068 | 333ms | n01377
-  - 069 | 335ms | n01336
-  - 070 | 340ms | n01293
-  - 071 | 341ms | n01292
-  - 072 | 343ms | n01576
-  - 073 | 346ms | n01511
-  - 074 | 351ms | n01566
-  - 075 | 352ms | n01272
-  - 076 | 355ms | n01547
-  - 077 | 355ms | n01560
-  - 078 | 358ms | n01591
-  - 079 | 360ms | n01294
-  - 080 | 361ms | n01540
-  - 081 | 362ms | n01278
-  - 082 | 363ms | n01281
-  - 083 | 363ms | n01295
-  - 084 | 367ms | n01521
-  - 085 | 368ms | n01505
-  - 086 | 369ms | n01545
-  - 087 | 369ms | n01546
-  - 088 | 369ms | n01554
-  - 089 | 371ms | n01364
-  - 090 | 371ms | n01558
-  - 091 | 371ms | n01559
-  - 092 | 372ms | n01498
-  - 093 | 373ms | n01501
-  - 094 | 373ms | n01535
-  - 095 | 375ms | n01502
-  - 096 | 375ms | n01567
-  - 097 | 376ms | n01184
-  - 098 | 376ms | n01509
-  - 099 | 376ms | n01543
-  - 100 | 377ms | n01564
-  - 101 | 378ms | n01522
-  - 102 | 378ms | n01541
-  - 103 | 378ms | n01579
-  - 104 | 379ms | n01280
-  - 105 | 379ms | n01530
-  - 106 | 379ms | n01551
-  - 107 | 380ms | n01504
-  - 108 | 380ms | n01520
-  - 109 | 380ms | n01526
-  - 110 | 380ms | n01529
-  - 111 | 381ms | n01271
-  - 112 | 381ms | n01273
-  - 113 | 381ms | n01503
-  - 114 | 382ms | n01261
-  - 115 | 382ms | n01508
-  - 116 | 382ms | n01514
-  - 117 | 384ms | n01507
-  - 118 | 384ms | n01524
-  - 119 | 384ms | n01533
-  - 120 | 384ms | n01586
-  - 121 | 385ms | n01523
-  - 122 | 386ms | n01525
-  - 123 | 387ms | n01268
-  - 124 | 387ms | n01516
-  - 125 | 388ms | n01562
-  - 126 | 389ms | n01499
-  - 127 | 390ms | n01378
-  - 128 | 390ms | n01544
-  - 129 | 391ms | n01577
-  - 130 | 392ms | n01282
-  - 131 | 392ms | n01542
-  - 132 | 399ms | n01262
-  - 133 | 399ms | n01513
-  - 134 | 403ms | n00016
-  - 135 | 413ms | n01258
-  - 136 | 418ms | n01550
-  - 137 | 419ms | n01283
-  - 138 | 419ms | n01285
-  - 139 | 420ms | n01284
-  - 140 | 421ms | n01515
-  - 141 | 422ms | n01246
-  - 142 | 423ms | n01257
-  - 143 | 430ms | n01247
-  - 144 | 434ms | n01183
-  - 145 | 435ms | n01297
-  - 146 | 436ms | n01185
-  - 147 | 443ms | n01180
-  - 148 | 446ms | n01286
-  - 149 | 448ms | n01182
-  - 150 | 456ms | n01181
-  - 151 | 461ms | n01266
-  - 152 | 462ms | n01549
-  - 153 | 467ms | n01452
-  - 154 | 469ms | n01441
-  - 155 | 474ms | n00535
-  - 156 | 486ms | n01253
-  - 157 | 489ms | n01192
-  - 158 | 526ms | n01263
-  - 159 | 527ms | n01572
-  - 160 | 531ms | n01553
-  - 161 | 538ms | n01260
-  - 162 | 545ms | n01321
-  - 163 | 565ms | n01327
-  - 164 | 569ms | n00017
-  - 165 | 570ms | n01442
-  - 166 | 572ms | n01205
-  - 167 | 573ms | n01312
-  - 168 | 574ms | n01417
-  - 169 | 576ms | n01326
-  - 170 | 577ms | n01151
-  - 171 | 578ms | n01256
-  - 172 | 580ms | n01316
-  - 173 | 580ms | n01323
-  - 174 | 584ms | n01320
-  - 175 | 585ms | n01324
-  - 176 | 589ms | n01325
-  - 177 | 590ms | n01329
-  - 178 | 596ms | n01328
-  - 179 | 597ms | n01300
-  - 180 | 598ms | n01298
-  - 181 | 599ms | n01299
-  - 182 | 600ms | n01536
-  - 183 | 601ms | n01330
-  - 184 | 620ms | n01152
-  - 185 | 627ms | n01160
-  - 186 | 631ms | n00567
-  - 187 | 632ms | n01318
-  - 188 | 640ms | n01319
-  - 189 | 640ms | n01322
-  - 190 | 647ms | n01317
-  - 191 | 647ms | n01406
-  - 192 | 656ms | n01370
-  - 193 | 658ms | n01376
-  - 194 | 666ms | n00926
-  - 195 | 668ms | n01459
-  - 196 | 676ms | n01315
-  - 197 | 676ms | n01602
-  - 198 | 679ms | n01314
-  - 199 | 686ms | n01385
-  - 200 | 692ms | n01052
+  - 001 | 74ms | n01542
+  - 002 | 84ms | n01493
+  - 003 | 91ms | n01676
+  - 004 | 96ms | n01769
+  - 005 | 114ms | n01504
+  - 006 | 121ms | n01759
+  - 007 | 130ms | n01518
+  - 008 | 132ms | n01761
+  - 009 | 133ms | n01770
+  - 010 | 142ms | n01762
+  - 011 | 143ms | n01510
+  - 012 | 144ms | n00358
+  - 013 | 151ms | n01744
+  - 014 | 154ms | n01409
+  - 015 | 156ms | n01509
+  - 016 | 156ms | n01699
+  - 017 | 178ms | n01758
+  - 018 | 184ms | n01750
+  - 019 | 184ms | n01764
+  - 020 | 184ms | n01766
+  - 021 | 185ms | n01748
+  - 022 | 190ms | n01752
+  - 023 | 196ms | n01517
+  - 024 | 206ms | n01767
+  - 025 | 208ms | n01757
+  - 026 | 209ms | n01521
+  - 027 | 210ms | n01760
+  - 028 | 210ms | n01772
+  - 029 | 211ms | n01755
+  - 030 | 212ms | n01746
+  - 031 | 213ms | n01779
+  - 032 | 214ms | n01765
+  - 033 | 224ms | n01516
+  - 034 | 228ms | n01723
+  - 035 | 231ms | n01724
+  - 036 | 233ms | n01756
+  - 037 | 236ms | n01801
+  - 038 | 237ms | n01520
+  - 039 | 244ms | n01419
+  - 040 | 246ms | n01783
+  - 041 | 246ms | n01795
+  - 042 | 253ms | n01794
+  - 043 | 257ms | n01725
+  - 044 | 258ms | n01763
+  - 045 | 260ms | n01726
+  - 046 | 260ms | n01768
+  - 047 | 261ms | n01519
+  - 048 | 261ms | n01644
+  - 049 | 271ms | n01727
+  - 050 | 292ms | n01704
+  - 051 | 312ms | n01647
+  - 052 | 318ms | n01771
+  - 053 | 321ms | n01551
+  - 054 | 350ms | n01453
+  - 055 | 354ms | n01552
+  - 056 | 363ms | n01548
+  - 057 | 365ms | n01543
+  - 058 | 365ms | n01544
+  - 059 | 377ms | n01541
+  - 060 | 379ms | n01698
+  - 061 | 387ms | n01545
+  - 062 | 398ms | n01546
+  - 063 | 403ms | n01697
+  - 064 | 408ms | n01791
+  - 065 | 415ms | n01707
+  - 066 | 418ms | n01556
+  - 067 | 435ms | n01427
+  - 068 | 443ms | n01444
+  - 069 | 443ms | n01702
+  - 070 | 457ms | n01547
+  - 071 | 458ms | n01443
+  - 072 | 458ms | n01700
+  - 073 | 459ms | n01754
+  - 074 | 461ms | n01445
+  - 075 | 467ms | n01730
+  - 076 | 473ms | n01679
+  - 077 | 473ms | n01781
+  - 078 | 474ms | n01728
+  - 079 | 474ms | n01775
+  - 080 | 477ms | n01461
+  - 081 | 481ms | n01740
+  - 082 | 485ms | n00412
+  - 083 | 485ms | n01446
+  - 084 | 485ms | n01797
+  - 085 | 488ms | n01751
+  - 086 | 488ms | n01778
+  - 087 | 492ms | n01736
+  - 088 | 493ms | n01439
+  - 089 | 493ms | n01732
+  - 090 | 496ms | n01457
+  - 091 | 496ms | n01722
+  - 092 | 497ms | n01733
+  - 093 | 498ms | n01742
+  - 094 | 498ms | n01780
+  - 095 | 499ms | n01735
+  - 096 | 500ms | n01782
+  - 097 | 501ms | n01437
+  - 098 | 501ms | n01774
+  - 099 | 502ms | n01743
+  - 100 | 503ms | n01739
+  - 101 | 505ms | n01456
+  - 102 | 506ms | n01737
+  - 103 | 509ms | n01438
+  - 104 | 509ms | n01738
+  - 105 | 510ms | n01459
+  - 106 | 510ms | n01460
+  - 107 | 512ms | n01425
+  - 108 | 512ms | n01434
+  - 109 | 512ms | n01458
+  - 110 | 515ms | n01753
+  - 111 | 515ms | n01776
+  - 112 | 517ms | n01436
+  - 113 | 518ms | n01441
+  - 114 | 518ms | n01773
+  - 115 | 520ms | n01741
+  - 116 | 523ms | n01449
+  - 117 | 525ms | n01731
+  - 118 | 526ms | n01424
+  - 119 | 526ms | n01803
+  - 120 | 529ms | n00439
+  - 121 | 529ms | n01464
+  - 122 | 532ms | n01294
+  - 123 | 534ms | n01298
+  - 124 | 537ms | n01448
+  - 125 | 537ms | n01802
+  - 126 | 539ms | n01299
+  - 127 | 540ms | n01450
+  - 128 | 542ms | n01426
+  - 129 | 543ms | n01292
+  - 130 | 543ms | n01300
+  - 131 | 545ms | n01297
+  - 132 | 546ms | n01293
+  - 133 | 548ms | n01296
+  - 134 | 548ms | n01528
+  - 135 | 550ms | n01295
+  - 136 | 556ms | n01527
+  - 137 | 560ms | n01415
+  - 138 | 569ms | n01451
+  - 139 | 572ms | n01414
+  - 140 | 584ms | n01657
+  - 141 | 586ms | n01777
+  - 142 | 586ms | n01809
+  - 143 | 589ms | n01308
+  - 144 | 589ms | n01786
+  - 145 | 593ms | n01465
+  - 146 | 599ms | n01467
+  - 147 | 600ms | n01428
+  - 148 | 600ms | n01466
+  - 149 | 602ms | n01785
+  - 150 | 604ms | n01388
+  - 151 | 606ms | n01395
+  - 152 | 608ms | n01833
+  - 153 | 616ms | n01822
+  - 154 | 633ms | n01836
+  - 155 | 634ms | n01663
+  - 156 | 634ms | n01796
+  - 157 | 636ms | n01787
+  - 158 | 648ms | n01435
+  - 159 | 650ms | n01655
+  - 160 | 664ms | n01442
+  - 161 | 666ms | n01430
+  - 162 | 675ms | n01447
+  - 163 | 676ms | n01619
+  - 164 | 679ms | n01818
+  - 165 | 680ms | n01784
+  - 166 | 700ms | n01550
+  - 167 | 706ms | n01832
+  - 168 | 712ms | n01318
+  - 169 | 714ms | n01708
+  - 170 | 717ms | n01317
+  - 171 | 719ms | n01654
+  - 172 | 722ms | n01714
+  - 173 | 723ms | n01622
+  - 174 | 726ms | n01462
+  - 175 | 729ms | n01680
+  - 176 | 731ms | n01808
+  - 177 | 732ms | n01320
+  - 178 | 734ms | n01319
+  - 179 | 744ms | n01412
+  - 180 | 747ms | n01600
+  - 181 | 748ms | n01499
+  - 182 | 748ms | n01601
+  - 183 | 749ms | n01500
+  - 184 | 749ms | n01501
+  - 185 | 752ms | n01403
+  - 186 | 752ms | n01701
+  - 187 | 754ms | n01603
+  - 188 | 758ms | n01506
+  - 189 | 758ms | n01709
+  - 190 | 770ms | n01602
+  - 191 | 770ms | n01668
+  - 192 | 777ms | n01599
+  - 193 | 782ms | n01631
+  - 194 | 783ms | n01496
+  - 195 | 785ms | n01348
+  - 196 | 789ms | n01396
+  - 197 | 790ms | n01321
+  - 198 | 799ms | n01489
+  - 199 | 801ms | n01497
+  - 200 | 823ms | n01532
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1847,205 +1875,205 @@ proxy-groups:
   proxies:
   - AUTO-FASTEST
   - DIRECT
-  - 001 | 70ms | n01349
-  - 002 | 71ms | n01347
-  - 003 | 81ms | n01345
-  - 004 | 83ms | n01305
-  - 005 | 83ms | n01344
-  - 006 | 91ms | n01346
-  - 007 | 94ms | n01489
-  - 008 | 94ms | n01563
-  - 009 | 95ms | n01494
-  - 010 | 96ms | n01304
-  - 011 | 98ms | n01497
-  - 012 | 99ms | n01532
-  - 013 | 103ms | n01495
-  - 014 | 104ms | n01528
-  - 015 | 106ms | n01493
-  - 016 | 111ms | n01548
-  - 017 | 113ms | n01482
-  - 018 | 113ms | n01483
-  - 019 | 114ms | n01506
-  - 020 | 115ms | n01306
-  - 021 | 115ms | n01490
-  - 022 | 121ms | n01484
-  - 023 | 122ms | n01537
-  - 024 | 125ms | n01307
-  - 025 | 125ms | n01534
-  - 026 | 130ms | n01485
-  - 027 | 135ms | n01510
-  - 028 | 137ms | n01375
-  - 029 | 140ms | n01538
-  - 030 | 141ms | n01302
-  - 031 | 143ms | n01313
-  - 032 | 143ms | n01496
-  - 033 | 144ms | n01487
-  - 034 | 144ms | n01488
-  - 035 | 145ms | n01492
-  - 036 | 146ms | n01472
-  - 037 | 149ms | n01500
-  - 038 | 151ms | n01531
-  - 039 | 152ms | n00806
-  - 040 | 153ms | n01517
-  - 041 | 154ms | n01251
-  - 042 | 154ms | n01518
-  - 043 | 157ms | n01248
-  - 044 | 165ms | n01491
-  - 045 | 186ms | n01486
-  - 046 | 189ms | n01422
-  - 047 | 196ms | n01369
-  - 048 | 199ms | n01465
-  - 049 | 221ms | n01353
-  - 050 | 235ms | n01343
-  - 051 | 236ms | n00044
-  - 052 | 239ms | n01335
-  - 053 | 269ms | n01354
-  - 054 | 275ms | n00403
-  - 055 | 302ms | n01341
-  - 056 | 309ms | n01332
-  - 057 | 309ms | n01367
-  - 058 | 310ms | n01275
-  - 059 | 310ms | n01380
-  - 060 | 311ms | n01339
-  - 061 | 311ms | n01366
-  - 062 | 314ms | n01355
-  - 063 | 314ms | n01356
-  - 064 | 317ms | n01359
-  - 065 | 326ms | n01270
-  - 066 | 332ms | n01274
-  - 067 | 332ms | n01277
-  - 068 | 333ms | n01377
-  - 069 | 335ms | n01336
-  - 070 | 340ms | n01293
-  - 071 | 341ms | n01292
-  - 072 | 343ms | n01576
-  - 073 | 346ms | n01511
-  - 074 | 351ms | n01566
-  - 075 | 352ms | n01272
-  - 076 | 355ms | n01547
-  - 077 | 355ms | n01560
-  - 078 | 358ms | n01591
-  - 079 | 360ms | n01294
-  - 080 | 361ms | n01540
-  - 081 | 362ms | n01278
-  - 082 | 363ms | n01281
-  - 083 | 363ms | n01295
-  - 084 | 367ms | n01521
-  - 085 | 368ms | n01505
-  - 086 | 369ms | n01545
-  - 087 | 369ms | n01546
-  - 088 | 369ms | n01554
-  - 089 | 371ms | n01364
-  - 090 | 371ms | n01558
-  - 091 | 371ms | n01559
-  - 092 | 372ms | n01498
-  - 093 | 373ms | n01501
-  - 094 | 373ms | n01535
-  - 095 | 375ms | n01502
-  - 096 | 375ms | n01567
-  - 097 | 376ms | n01184
-  - 098 | 376ms | n01509
-  - 099 | 376ms | n01543
-  - 100 | 377ms | n01564
-  - 101 | 378ms | n01522
-  - 102 | 378ms | n01541
-  - 103 | 378ms | n01579
-  - 104 | 379ms | n01280
-  - 105 | 379ms | n01530
-  - 106 | 379ms | n01551
-  - 107 | 380ms | n01504
-  - 108 | 380ms | n01520
-  - 109 | 380ms | n01526
-  - 110 | 380ms | n01529
-  - 111 | 381ms | n01271
-  - 112 | 381ms | n01273
-  - 113 | 381ms | n01503
-  - 114 | 382ms | n01261
-  - 115 | 382ms | n01508
-  - 116 | 382ms | n01514
-  - 117 | 384ms | n01507
-  - 118 | 384ms | n01524
-  - 119 | 384ms | n01533
-  - 120 | 384ms | n01586
-  - 121 | 385ms | n01523
-  - 122 | 386ms | n01525
-  - 123 | 387ms | n01268
-  - 124 | 387ms | n01516
-  - 125 | 388ms | n01562
-  - 126 | 389ms | n01499
-  - 127 | 390ms | n01378
-  - 128 | 390ms | n01544
-  - 129 | 391ms | n01577
-  - 130 | 392ms | n01282
-  - 131 | 392ms | n01542
-  - 132 | 399ms | n01262
-  - 133 | 399ms | n01513
-  - 134 | 403ms | n00016
-  - 135 | 413ms | n01258
-  - 136 | 418ms | n01550
-  - 137 | 419ms | n01283
-  - 138 | 419ms | n01285
-  - 139 | 420ms | n01284
-  - 140 | 421ms | n01515
-  - 141 | 422ms | n01246
-  - 142 | 423ms | n01257
-  - 143 | 430ms | n01247
-  - 144 | 434ms | n01183
-  - 145 | 435ms | n01297
-  - 146 | 436ms | n01185
-  - 147 | 443ms | n01180
-  - 148 | 446ms | n01286
-  - 149 | 448ms | n01182
-  - 150 | 456ms | n01181
-  - 151 | 461ms | n01266
-  - 152 | 462ms | n01549
-  - 153 | 467ms | n01452
-  - 154 | 469ms | n01441
-  - 155 | 474ms | n00535
-  - 156 | 486ms | n01253
-  - 157 | 489ms | n01192
-  - 158 | 526ms | n01263
-  - 159 | 527ms | n01572
-  - 160 | 531ms | n01553
-  - 161 | 538ms | n01260
-  - 162 | 545ms | n01321
-  - 163 | 565ms | n01327
-  - 164 | 569ms | n00017
-  - 165 | 570ms | n01442
-  - 166 | 572ms | n01205
-  - 167 | 573ms | n01312
-  - 168 | 574ms | n01417
-  - 169 | 576ms | n01326
-  - 170 | 577ms | n01151
-  - 171 | 578ms | n01256
-  - 172 | 580ms | n01316
-  - 173 | 580ms | n01323
-  - 174 | 584ms | n01320
-  - 175 | 585ms | n01324
-  - 176 | 589ms | n01325
-  - 177 | 590ms | n01329
-  - 178 | 596ms | n01328
-  - 179 | 597ms | n01300
-  - 180 | 598ms | n01298
-  - 181 | 599ms | n01299
-  - 182 | 600ms | n01536
-  - 183 | 601ms | n01330
-  - 184 | 620ms | n01152
-  - 185 | 627ms | n01160
-  - 186 | 631ms | n00567
-  - 187 | 632ms | n01318
-  - 188 | 640ms | n01319
-  - 189 | 640ms | n01322
-  - 190 | 647ms | n01317
-  - 191 | 647ms | n01406
-  - 192 | 656ms | n01370
-  - 193 | 658ms | n01376
-  - 194 | 666ms | n00926
-  - 195 | 668ms | n01459
-  - 196 | 676ms | n01315
-  - 197 | 676ms | n01602
-  - 198 | 679ms | n01314
-  - 199 | 686ms | n01385
-  - 200 | 692ms | n01052
+  - 001 | 74ms | n01542
+  - 002 | 84ms | n01493
+  - 003 | 91ms | n01676
+  - 004 | 96ms | n01769
+  - 005 | 114ms | n01504
+  - 006 | 121ms | n01759
+  - 007 | 130ms | n01518
+  - 008 | 132ms | n01761
+  - 009 | 133ms | n01770
+  - 010 | 142ms | n01762
+  - 011 | 143ms | n01510
+  - 012 | 144ms | n00358
+  - 013 | 151ms | n01744
+  - 014 | 154ms | n01409
+  - 015 | 156ms | n01509
+  - 016 | 156ms | n01699
+  - 017 | 178ms | n01758
+  - 018 | 184ms | n01750
+  - 019 | 184ms | n01764
+  - 020 | 184ms | n01766
+  - 021 | 185ms | n01748
+  - 022 | 190ms | n01752
+  - 023 | 196ms | n01517
+  - 024 | 206ms | n01767
+  - 025 | 208ms | n01757
+  - 026 | 209ms | n01521
+  - 027 | 210ms | n01760
+  - 028 | 210ms | n01772
+  - 029 | 211ms | n01755
+  - 030 | 212ms | n01746
+  - 031 | 213ms | n01779
+  - 032 | 214ms | n01765
+  - 033 | 224ms | n01516
+  - 034 | 228ms | n01723
+  - 035 | 231ms | n01724
+  - 036 | 233ms | n01756
+  - 037 | 236ms | n01801
+  - 038 | 237ms | n01520
+  - 039 | 244ms | n01419
+  - 040 | 246ms | n01783
+  - 041 | 246ms | n01795
+  - 042 | 253ms | n01794
+  - 043 | 257ms | n01725
+  - 044 | 258ms | n01763
+  - 045 | 260ms | n01726
+  - 046 | 260ms | n01768
+  - 047 | 261ms | n01519
+  - 048 | 261ms | n01644
+  - 049 | 271ms | n01727
+  - 050 | 292ms | n01704
+  - 051 | 312ms | n01647
+  - 052 | 318ms | n01771
+  - 053 | 321ms | n01551
+  - 054 | 350ms | n01453
+  - 055 | 354ms | n01552
+  - 056 | 363ms | n01548
+  - 057 | 365ms | n01543
+  - 058 | 365ms | n01544
+  - 059 | 377ms | n01541
+  - 060 | 379ms | n01698
+  - 061 | 387ms | n01545
+  - 062 | 398ms | n01546
+  - 063 | 403ms | n01697
+  - 064 | 408ms | n01791
+  - 065 | 415ms | n01707
+  - 066 | 418ms | n01556
+  - 067 | 435ms | n01427
+  - 068 | 443ms | n01444
+  - 069 | 443ms | n01702
+  - 070 | 457ms | n01547
+  - 071 | 458ms | n01443
+  - 072 | 458ms | n01700
+  - 073 | 459ms | n01754
+  - 074 | 461ms | n01445
+  - 075 | 467ms | n01730
+  - 076 | 473ms | n01679
+  - 077 | 473ms | n01781
+  - 078 | 474ms | n01728
+  - 079 | 474ms | n01775
+  - 080 | 477ms | n01461
+  - 081 | 481ms | n01740
+  - 082 | 485ms | n00412
+  - 083 | 485ms | n01446
+  - 084 | 485ms | n01797
+  - 085 | 488ms | n01751
+  - 086 | 488ms | n01778
+  - 087 | 492ms | n01736
+  - 088 | 493ms | n01439
+  - 089 | 493ms | n01732
+  - 090 | 496ms | n01457
+  - 091 | 496ms | n01722
+  - 092 | 497ms | n01733
+  - 093 | 498ms | n01742
+  - 094 | 498ms | n01780
+  - 095 | 499ms | n01735
+  - 096 | 500ms | n01782
+  - 097 | 501ms | n01437
+  - 098 | 501ms | n01774
+  - 099 | 502ms | n01743
+  - 100 | 503ms | n01739
+  - 101 | 505ms | n01456
+  - 102 | 506ms | n01737
+  - 103 | 509ms | n01438
+  - 104 | 509ms | n01738
+  - 105 | 510ms | n01459
+  - 106 | 510ms | n01460
+  - 107 | 512ms | n01425
+  - 108 | 512ms | n01434
+  - 109 | 512ms | n01458
+  - 110 | 515ms | n01753
+  - 111 | 515ms | n01776
+  - 112 | 517ms | n01436
+  - 113 | 518ms | n01441
+  - 114 | 518ms | n01773
+  - 115 | 520ms | n01741
+  - 116 | 523ms | n01449
+  - 117 | 525ms | n01731
+  - 118 | 526ms | n01424
+  - 119 | 526ms | n01803
+  - 120 | 529ms | n00439
+  - 121 | 529ms | n01464
+  - 122 | 532ms | n01294
+  - 123 | 534ms | n01298
+  - 124 | 537ms | n01448
+  - 125 | 537ms | n01802
+  - 126 | 539ms | n01299
+  - 127 | 540ms | n01450
+  - 128 | 542ms | n01426
+  - 129 | 543ms | n01292
+  - 130 | 543ms | n01300
+  - 131 | 545ms | n01297
+  - 132 | 546ms | n01293
+  - 133 | 548ms | n01296
+  - 134 | 548ms | n01528
+  - 135 | 550ms | n01295
+  - 136 | 556ms | n01527
+  - 137 | 560ms | n01415
+  - 138 | 569ms | n01451
+  - 139 | 572ms | n01414
+  - 140 | 584ms | n01657
+  - 141 | 586ms | n01777
+  - 142 | 586ms | n01809
+  - 143 | 589ms | n01308
+  - 144 | 589ms | n01786
+  - 145 | 593ms | n01465
+  - 146 | 599ms | n01467
+  - 147 | 600ms | n01428
+  - 148 | 600ms | n01466
+  - 149 | 602ms | n01785
+  - 150 | 604ms | n01388
+  - 151 | 606ms | n01395
+  - 152 | 608ms | n01833
+  - 153 | 616ms | n01822
+  - 154 | 633ms | n01836
+  - 155 | 634ms | n01663
+  - 156 | 634ms | n01796
+  - 157 | 636ms | n01787
+  - 158 | 648ms | n01435
+  - 159 | 650ms | n01655
+  - 160 | 664ms | n01442
+  - 161 | 666ms | n01430
+  - 162 | 675ms | n01447
+  - 163 | 676ms | n01619
+  - 164 | 679ms | n01818
+  - 165 | 680ms | n01784
+  - 166 | 700ms | n01550
+  - 167 | 706ms | n01832
+  - 168 | 712ms | n01318
+  - 169 | 714ms | n01708
+  - 170 | 717ms | n01317
+  - 171 | 719ms | n01654
+  - 172 | 722ms | n01714
+  - 173 | 723ms | n01622
+  - 174 | 726ms | n01462
+  - 175 | 729ms | n01680
+  - 176 | 731ms | n01808
+  - 177 | 732ms | n01320
+  - 178 | 734ms | n01319
+  - 179 | 744ms | n01412
+  - 180 | 747ms | n01600
+  - 181 | 748ms | n01499
+  - 182 | 748ms | n01601
+  - 183 | 749ms | n01500
+  - 184 | 749ms | n01501
+  - 185 | 752ms | n01403
+  - 186 | 752ms | n01701
+  - 187 | 754ms | n01603
+  - 188 | 758ms | n01506
+  - 189 | 758ms | n01709
+  - 190 | 770ms | n01602
+  - 191 | 770ms | n01668
+  - 192 | 777ms | n01599
+  - 193 | 782ms | n01631
+  - 194 | 783ms | n01496
+  - 195 | 785ms | n01348
+  - 196 | 789ms | n01396
+  - 197 | 790ms | n01321
+  - 198 | 799ms | n01489
+  - 199 | 801ms | n01497
+  - 200 | 823ms | n01532
 rules:
 - MATCH,PROXY
